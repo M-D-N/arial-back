@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "redaktor_straniczies",
+  "info": {
+    "singularName": "redaktor-straniczy",
+    "pluralName": "redaktor-straniczies",
+    "displayName": "Редактор страницы"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "default": "Имя Фамилия",
+      "required": true
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "socialnetworks": {
+      "type": "component",
+      "component": "shared.image-link",
+      "repeatable": true
+    }
+  }
+}
